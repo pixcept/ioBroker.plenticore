@@ -27,11 +27,11 @@
   },
   "dependencies": {
     "@iobroker/adapter-core": "^3.0.4",
-	"@strathcole/iob-lib": "^0.1.4",
-	"suncalc2": "^1.8.0"
+    "@strathcole/iob-lib": "^0.1.4",
+    "suncalc2": "^1.8.0"
   },
   "devDependencies": {
-    "@iobroker/testing": "^2.4.0",
+    "@iobroker/testing": "^6.3.4",
     "axios": "^0.21.1",
     "chai": "^4.2.0",
     "gulp": "^4.0.2",
